@@ -73,11 +73,25 @@ const Footer: React.FC = () => {
 
         <div className="pt-10 border-t border-slate-900 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0 text-slate-500 text-sm">
           <p>© {new Date().getFullYear()} Shelter Way Agencies. All rights reserved.</p>
+          
+          <p className="font-medium">
+            Designed by <a 
+              href="https://novus-studios.vercel.app" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="text-emerald-500 hover:text-emerald-400 font-bold transition-all hover:underline underline-offset-4"
+            >
+              Novus Studios
+            </a>
+          </p>
+
           <div className="flex space-x-6">
             <a href="#" className="hover:text-emerald-400">Privacy Policy</a>
             <a href="#" className="hover:text-emerald-400">Terms of Service</a>
           </div>
-          <p className="text-slate-600 italic">This is a concept website showcasing a modern digital presence for Shelter Way Agencies.</p>
+        </div>
+        <div className="mt-8 text-center">
+          <p className="text-slate-700 italic text-[10px]">This is a concept website showcasing a modern digital presence for Shelter Way Agencies.</p>
         </div>
       </div>
     </footer>
